@@ -1,105 +1,52 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: Arial, sans-serif;
     background: #f4f6fb;
-    color: #333;
-    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 
-/* Main Container */
-.container {
-    max-width: 900px;
-    margin: auto;
+form {
     background: white;
     padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
-/* Header */
-header {
+h2 {
     text-align: center;
-    margin-bottom: 30px;
+    color: #333;
+    margin-bottom: 20px;
 }
 
-header h1 {
-    font-size: 32px;
-    font-weight: 600;
-}
-
-.role {
-    font-size: 18px;
-    color: #4a6cf7;
-    margin-top: 5px;
-}
-
-.college {
-    font-size: 14px;
-    color: #666;
-    margin-top: 5px;
-}
-
-/* Sections */
-section {
-    margin-bottom: 30px;
-}
-
-section h2 {
-    font-size: 22px;
-    margin-bottom: 10px;
-    color: #4a6cf7;
-}
-
-section p {
-    font-size: 15px;
-    line-height: 1.7;
-}
-
-/* Table */
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-}
-
-table th {
-    background: #4a6cf7;
-    color: white;
-    padding: 10px;
-    text-align: left;
-}
-
-table td {
-    border: 1px solid #ddd;
-    padding: 10px;
-    font-size: 14px;
-}
-
-table tr:nth-child(even) {
-    background: #f9f9f9;
-}
-
-/* Footer */
-footer {
-    text-align: center;
-    border-top: 1px solid #ddd;
-    padding-top: 15px;
-    font-size: 14px;
+label {
+    font-weight: bold;
     color: #555;
 }
 
-
-/* Profile Image */
-.profile-pic {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #4a6cf7;
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
     margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: #4a6cf7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #3b5be0;
 }
